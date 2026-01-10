@@ -1,16 +1,28 @@
-# React + Vite
+# 🧪 AI Cosmetic Formulator (Enterprise R&D Interface)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Capstone Project by Dicoding x Accenture**
+> *Role: Team Lead, System Analyst, Frontend Engineer*
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
+Frontend Interface & Architectural Design untuk platform **Agentic AI** yang mensimulasikan riset formula kosmetik. Proyek ini berfokus pada visualisasi data kimia kompleks dan orkestrasi alur kerja AI yang user-friendly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ⚠️ Demo Configuration (Simulation Mode)
+> **Note:** For demonstration stability and to avoid API rate limits (Google Gemini Free Tier), this repository is currently set to **"Simulation Mode"**. The backend uses a fallback dataset with a simulated latency (8s) to replicate the Agentic Workflow experience without risking timeouts.
 
-## React Compiler
+## 👨‍💻 My Contributions
+### 1. System Analysis & Leadership
+- **Strategic Pivot:** Memimpin transisi arsitektur dari Traditional Recommendation ke **Full Agentic AI Workflow** untuk fleksibilitas riset.
+- **Workflow Design:** Merancang diagram BPMN/Sequence untuk menangani *Asynchronous Process*.
+- **Team Leadership:** Mengelola tim beranggotakan 5 orang (Machine Learning & Cloud).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 2. Frontend Engineering
+- **Component Architecture:** Membangun UI modular menggunakan **React.js**.
+- **Data Visualization:** Merender struktur molekul 3D dan data keamanan (Safety Score).
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Design:** Figma, Mermaid.js
+- **Frontend:** React.js, Tailwind CSS
+- **Integration:** REST API Consumption
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Note: This repository focuses on the Frontend implementation and System Documentation.*
