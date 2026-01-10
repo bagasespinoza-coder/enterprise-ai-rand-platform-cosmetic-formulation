@@ -13,16 +13,15 @@ Frontend Interface & Architectural Design untuk platform **Agentic AI** yang men
 ### 1. System Analysis & Leadership
 - **Strategic Pivot:** Memimpin transisi arsitektur dari Traditional Recommendation ke **Full Agentic AI Workflow** untuk fleksibilitas riset.
 - **Workflow Design:** Merancang diagram BPMN/Sequence untuk menangani *Asynchronous Process*.
-- **Team Leadership:** Mengelola tim beranggotakan 5 orang (Machine Learning & Cloud).
+- **Team Leadership:** Memimpin tim lintas divisi beranggotakan 5 orang (3 Machine Learning & 2 Web Engineers) untuk mengintegrasikan model AI kompleks ke dalam antarmuka web yang responsif.
 
 ### 2. Frontend Engineering
 - **Component Architecture:** Membangun UI modular menggunakan **React.js**.
-- **Data Visualization:** Merender struktur molekul 3D dan data keamanan (Safety Score).
+- **Data Visualization:** Merender visualisasi struktur kimia 2D (Skeletal Formula) secara dinamis dari kode SMILES untuk memudahkan identifikasi senyawa.
 
 ## 🛠️ Tech Stack
 - **Design:** Figma, Mermaid.js
 - **Frontend:** React.js, Tailwind CSS
 - **Integration:** REST API Consumption
-
----
 *Note: This repository focuses on the Frontend implementation and System Documentation.*
+
