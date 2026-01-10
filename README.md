@@ -23,5 +23,5 @@ Frontend Interface & Architectural Design untuk platform **Agentic AI** yang men
 - **Design:** Figma, Mermaid.js
 - **Frontend:** React.js, Tailwind CSS
 - **Integration:** REST API Consumption
-*Note: This repository focuses on the Frontend implementation and System Documentation.*
+
 
